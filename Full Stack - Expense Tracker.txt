@@ -1,0 +1,187 @@
+HTML 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Input Table with Submit</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .form-container {
+      background: #fff;
+      padding: 20px 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      width: 350px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .input-table {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    label {
+      font-weight: bold;
+      padding-top: 6px;
+    }
+
+    input {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      transition: border-color 0.2s;
+    }
+
+    input:focus {
+      border-color: #007bff;
+      outline: none;
+    }
+
+    .submit-btn {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      background-color: #007bff;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 0.2s;
+    }
+
+    .submit-btn:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <form class="form-container">
+    <h2>User Info</h2>
+
+    <div class="input-table">
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Enter name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter email" required>
+
+      <label for="age">Age:</label>
+      <input type="number" id="age" placeholder="Enter age" required>
+    </div>
+
+    <button type="submit" class="submit-btn">Submit</button>
+  </form>
+
+</body>
+</html>
+
+
+CSS
+
+body{
+    margin:0;
+    padding:0;
+    background-color: white;
+}
+.main-box{
+    width:90%;
+    height:500px;
+    margin-top:50px;
+    margin-left: 75px;
+    display:flex ;
+    justify-content:space-around;
+    align-items: center;
+    flex-direction: row;
+    background-color: rgb(184, 184, 149);
+    
+}
+.main-box-1{
+    width:45%;
+    height: 100%;
+    background-color: grey;
+    
+     
+}
+.main-box-2{
+    width:45%;
+    height: 100%;
+    background-color: grey;
+
+    
+}
+.header{
+    width:100%;
+    height: 15%;
+    background-color: rgb(150, 154, 168);
+}
+.heading-font{
+    font-family: "Bricolage Grotesque", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    font-size:xx-large;
+    margin-left: 395px;
+}
+.in-head{
+    width:100%;
+    height:100%;
+    background-color: rgb(150, 154, 168);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.in-head-txt{
+    width:45%;
+    height:100%;
+    font-family: "Roboto Mono", monospace;
+    font-size: large;
+
+}
+.date{
+    width:55%;
+    height:100%;
+}
+.form{
+    width:100%;
+    height:75%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.font{
+    font-family: "Roboto Mono", monospace;
+    font-size: large;
+}
+
+JS
+
+ const today = new Date();
+    const options = { day: 'numeric', month: 'long' };
+    const formattedDate = today.toLocaleDateString('en-US', options);
+    document.getElementById('date').textContent = formattedDate;
+
+PREVIEW OF PROJECT :
+
+
